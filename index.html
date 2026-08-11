@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fig &amp; Filter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav-brand" href="index.html">Fig &amp; Filter</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Hero">
+      <div class="hero-inner">
+        <h1 class="hero-brand">Fig &amp; Filter</h1>
+        <p class="hero-tagline">Roasted here. Baked here. Poured for you.</p>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero-espresso-pour.jpg" alt="Espresso pouring from the portafilter into a white cup at the Fig &amp; Filter counter">
+      </div>
+    </section>
+
+    <div class="essentials">
+      <div class="essentials-inner">
+        <p><span class="status"><span class="dot" aria-hidden="true"></span>Open</span> Tuesday to Sunday, 7:30am &ndash; 5:00pm &middot; 8 Chalk Lane</p>
+        <a class="btn-primary" href="visit.html">Find us</a>
+      </div>
+    </div>
+
+    <section aria-label="Three reasons to visit">
+      <div class="container">
+        <div class="reason-grid">
+          <div class="reason">
+            <h3>We roast our own.</h3>
+            <p>Small batches, twice a week, in the machine you can see from the counter. If you can smell it, it was probably roasted within the last few days.</p>
+          </div>
+          <div class="reason">
+            <h3>The kitchen doesn't cut corners.</h3>
+            <p>Everything in the pastry case was made on site that morning. When the almond croissants run out, they run out.</p>
+          </div>
+          <div class="reason">
+            <h3>Stay as long as you like.</h3>
+            <p>Big tables, honest wifi, and nobody hovering to turn your seat. Laptops welcome on weekdays; humans welcome always.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Secondary teaser">
+      <div class="container teaser">
+        <div class="reason-media" style="margin: 0 auto 24px; max-width: 480px;">
+          <img src="images/latte-art.jpg" alt="Close-up of heart-shaped latte art in a Fig &amp; Filter cup">
+        </div>
+        <p>Hungry already? <a class="link-secondary" href="menu.html">See the full menu &rarr;</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="nav-brand">Fig &amp; Filter</span>
+      <ul class="footer-links">
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="catering.html">Catering</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+      <p>8 Chalk Lane</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('nav-toggle');
+      var links = document.getElementById('nav-links');
+      toggle.addEventListener('click', function () {
+        var open = links.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
+</body>
+</html>
